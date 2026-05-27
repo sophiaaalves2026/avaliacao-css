@@ -1,0 +1,77 @@
+/* CARDÁPIO */
+
+.menu{
+    padding: 60px 0;
+}
+
+.menu h1{
+    color: #6b4226;
+
+    font-weight: bold;
+
+    margin-bottom: 50px;
+}
+
+.card{
+    border: none;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+
+    background-color: white;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img{
+    height: 250px;
+
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 20px;
+}
+
+.card-title{
+    color: #6b4226;
+
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+.card-text{
+    color: #555;
+
+    margin: 15px 0;
+}
+
+.fw-bold{
+    color: #d88c9a;
+
+    font-size: 20px;
+}
+
+.btn-dark{
+    background-color: #6b4226;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 10px 20px;
+
+    transition: 0.3s;
+}
+
+.btn-dark:hover{
+    background-color: #d88c9a;
+}
